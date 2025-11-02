@@ -1,0 +1,329 @@
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>럭키비키 주식회사 🍀</title>
+  <style>
+    body {
+      font-family: "Pretendard", "Arial", sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #ffe3e3, #b8e0ff);
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6b81;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      position: relative;
+    }
+
+    header img {
+      width: 90px;
+      position: absolute;
+      left: 20px;
+      top: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.4em;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background-color: #ff8fab;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .team {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .member {
+      background-color: white;
+      border-radius: 12px;
+      padding: 20px;
+      width: 270px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+      text-align: left;
+      transition: 0.3s;
+    }
+
+    .member:hover {
+      transform: scale(1.05);
+    }
+
+    .member img {
+      display: block;
+      margin: 0 auto 10px auto;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+    }
+
+    .member h3 {
+      text-align: center;
+      color: #ff6b81;
+    }
+
+    .member p {
+      line-height: 1.6;
+      font-size: 0.95em;
+    }
+
+    .highlight {
+      color: #ff6b81;
+      font-weight: bold;
+    }
+
+    /* 아래는 나머지 디자인 (카드뽑기, 갤러리 등) */
+    .card-demo {
+      background-color: #ffffffcc;
+      border-radius: 10px;
+      padding: 20px;
+      display: inline-block;
+      margin-top: 20px;
+      box-shadow: 3px 3px 15px rgba(0,0,0,0.2);
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .card-demo.flip {
+      transform: rotateY(180deg);
+    }
+
+    #result {
+      font-size: 1.2em;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    button {
+      background-color: #ff6b81;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff4d6d;
+    }
+
+    footer {
+      background-color: #ff6b81;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/8332/8332057.png" alt="럭키비키 로고">
+    <h1>럭키비키 주식회사 🍀</h1>
+    <p>작지만 행운이 가득한 카드뽑기 회사!</p>
+  </header>
+
+  <nav>
+    <a href="#home">홈</a>
+    <a href="#about">회사소개</a>
+    <a href="#team">CEO소개</a>
+    <a href="#draw">카드뽑기</a>
+    <a href="#gallery">갤러리</a>
+    <a href="#contact">연락하기</a>
+  </nav>
+
+  <!-- 홈 -->
+  <section id="home">
+    <h2>환영합니다 🎉</h2>
+    <p><strong>럭키비키 주식회사</strong>에 오신 걸 환영합니다!  
+    저희는 카드 한 장으로 행운과 미소를 전해주는 작은 카드뽑기 회사입니다.<br>
+    매일매일 새로운 행운을 경험해보세요 🍀</p>
+  </section>
+
+  <!-- 회사소개 -->
+  <section id="about">
+    <h2>회사 소개</h2>
+    <p>
+      럭키비키 주식회사는 “작은 카드 한 장이 누군가의 하루를 행복하게 만든다”는 신념으로 시작되었습니다.<br>
+      저희는 단순한 카드뽑기 회사가 아닌, **행운을 전하는 행복 브랜드**가 되고 싶어요.<br><br>
+      🎯 <strong>비전</strong>: 모두가 웃는 세상을 만드는 카드  
+      <br>💡 <strong>핵심가치</strong>: 즐거움, 창의성, 진심
+    </p>
+  </section>
+
+  <!-- CEO소개 (디테일 추가 버전) -->
+  <section id="team">
+    <h2>CEO 소개 👨‍💼</h2>
+    <div class="team">
+      <div class="member">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="박진우">
+        <h3>박진우</h3>
+        <p>
+          <span class="highlight">박진우 CEO</span>는 아이디어가 넘치고, 늘 새로운 걸 시도하는 창의력의 대명사예요 🎨.<br>
+          회사의 <strong>디자인과 카드 문구</strong>를 담당하며, 모든 제품에 “진우 감성”을 불어넣어요.<br><br>
+          ✨ 특징: 꼼꼼하고 완벽주의 스타일<br>
+          ❤️ 좋아하는 것: 음식, 먹기<br>
+          🌟 역할: 럭키비키의 브랜드 이미지 리더
+        </p>
+      </div>
+
+      <div class="member">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140037.png" alt="문찬영">
+        <h3>문찬영</h3>
+        <p>
+          <span class="highlight">문찬영 CEO</span>는 팀의 분위기 메이커이자 유머 담당이에요 😆.<br>
+          항상 밝고 긍정적인 에너지로 팀을 웃게 만들고, 새로운 이벤트 아이디어를 잘 내요.<br><br>
+          ✨ 특징: 사교적이고 재치 있는 성격<br>
+          ❤️ 좋아하는 것: 카드 뒤집기 게임, 사람 웃기기<br>
+          🌟 역할: 회사의 아이디어 엔진 & 홍보 담당
+        </p>
+      </div>
+
+      <div class="member">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140051.png" alt="한주원">
+        <h3>한주원</h3>
+        <p>
+          <span class="highlight">한주원 CEO</span>은 팀을 든든하게 이끄는 리더예요 💼.<br>
+          어려운 일이 생겨도 침착하게 해결책을 찾고, 모두의 의견을 잘 모아줘요.<br><br>
+          ✨ 특징: 책임감 강하고 계획적인 스타일<br>
+          ❤️ 좋아하는 것: 목표 세우기, 노트 정리<br>
+          🌟 역할: 럭키비키의 리더 & 전략가
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 나머지 페이지는 이전 버전과 동일 -->
+  <section id="draw">
+    <h2>오늘의 카드 뽑기 🎴</h2>
+    <div class="card-demo" id="card">
+      <p id="result">행운의 카드를 뽑아보세요!</p>
+    </div>
+    <br>
+    <button onclick="drawCard()">카드 뽑기</button>
+  </section>
+
+  <section id="gallery">
+    <h2>럭키비키 갤러리 📸</h2>
+    <p>우리 회사의 활동 모습이에요!</p>
+    <div class="team">
+      <div class="member"><img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" width="100" /><p>카드 디자인 회의</p></div>
+      <div class="member"><img src="https://cdn-icons-png.flaticon.com/512/3159/3159613.png" width="100" /><p>행운 카드 제작 중</p></div>
+      <div class="member"><img src="https://cdn-icons-png.flaticon.com/512/3069/3069265.png" width="100" /><p>고객의 웃음은 우리의 기쁨!</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>연락하기 ✉️</h2>
+    <p>문의사항이 있다면 CEO <strong>박진우</strong>, <strong>문찬영</strong>, <strong>한주원</strong>에게 연락해주세요!</p>
+    <p>이메일: <a href="mailto:luckybicky@hallyu-elementary.sch.kr">luckybicky@hallyu-elementary.sch.kr</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 럭키비키 주식회사. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const cards = [
+      "🍀 오늘은 행운의 날! 좋은 일이 생길 거예요!",
+      "🌈 친구에게 웃음을 주면 복이 찾아와요!",
+      "🎉 깜짝 놀랄 좋은 소식이 찾아올지도 몰라요!",
+      "💫 오늘은 당신의 아이디어가 빛나는 날이에요!",
+      "🍭 달콤한 간식을 먹으면 기분이 더 좋아질 거예요!",
+      "🌻 웃는 얼굴이 최고의 행운이에요!",
+      "🐱 귀여운 동물을 만나면 행복이 두 배!",
+      "🎁 기대하지 않은 선물이 찾아올지도 몰라요!",
+      "🦋 새로운 친구가 당신을 기다리고 있어요!",
+      "🔥 열심히 노력한 일이 곧 결실을 맺어요!",
+      "🌟 별빛이 반짝이듯 오늘도 당신이 빛나요!",
+      "💖 누군가가 당신을 응원하고 있어요!"
+    ];
+
+    function drawCard() {
+      const card = document.getElementById("card");
+      card.classList.add("flip");
+      setTimeout(() => {
+        const random = Math.floor(Math.random() * cards.length);
+        document.getElementById("result").innerText = cards[random];
+        card.classList.remove("flip");
+      }, 600);
+    }
+  </script>
+</body>
+</html>
+
+
+ 1. Sign Notepad++ binaries with GlobalSign certificat to fix false-positive alerts.
+ 2. Fix Monitoring in one view affects selections and position in second view.
+ 3. Fix Shortcut Mapper memory leak issue.
+ 4. Enhance Perl FunctionList for class.
+ 5. Fix pressing Alt or Tab causes controls redrawing problem in UDL dialog.
+
+
+Notepad++ v8.8.6 new features & bug-fixes:
+
+ 1. Add capacity of pasting multiline into Find/Replace fields.
+ 2. Improve UAC in Notepad++ for seamless elevated operations.
+ 3. Fix Pin Tab operation being too long with many opened documents.
+ 4. Add 2 new full-readonly modes via command line argument (-fullReadOnly & -fullReadOnlySavingForbidden).
+ 5. Add apply/remove read-only for all documents commands.
+ 6. Column Editor enhancement: GUI input fields now support radix to match the output format.
+ 7. Add Window dialog "File Modified Time" sorting capacity.
+ 8. Fix NPPN_CMDLINEPLUGINMSG not working issue & define the pluginMessage usage protocol.
+ 9. Fix pasting from column mode to multi-selection issue due to different EOL.
+10. Add NPPM_GETNPPSETTINGSDIRPATH message to get Notepad++ settings directory path.
+11. Enhance SQL function list parser.
+12. Fix C# function list not working with comments.
+13. Add function list ability for CSS.
+14. Allow user to customize max selected chars to auto-fill "Find what" field.
+15. Restore undo/redo behaviour in Find/Replace fields after Copy/Paste or Ctrl-F.
+16. Fix text corruption issue caused by selection within multibyte characters.
+17. Fix DOCTYPE styling in xml and html.
+18. Fix double clicking on edit zone border creates a new tab issue.
+19. Update cURL in WinGUp (Notepad++ updater) for fixing security issue CVE-2025-5399.
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.7/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.5
+
